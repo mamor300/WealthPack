@@ -1,0 +1,16 @@
+Package: WealthPack
+Title: Provides Support Functions for Wealth Simulator
+Version: 0.0.0.9000
+Authors@R: 
+    	person("Matt", "Amor", , "matt.j.amor@gmail.com", role = c("aut", "cre"))
+Description:
+	This package defines several functions and default datasets help simulate wealth changes over time. There are two ARMA simulators (one clips negative values), several basic multiplier functions, and two wealth simulators. Also established are defaults for inflation, market shifts, individual wealth shifts, and market impact variables. 
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.2
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    stats
+Depends: 
+    R (>= 3.5)
+LazyData: true
