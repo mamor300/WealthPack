@@ -4,7 +4,7 @@
 \alias{mar}
 \title{The market-wide wealth shifts}
 \format{
-A vector of length 100
+A vector of length 50
 \describe{
 \item{x}{simulated annual shifts in market value}
 }

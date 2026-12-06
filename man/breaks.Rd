@@ -6,7 +6,7 @@
 \format{
 A matrix of length 6 and width of 100
 \describe{
-\item{V1:V100}{annual tax bracket thresholds}
+\item{V1:V50}{annual tax bracket thresholds}
 }
 }
 \usage{

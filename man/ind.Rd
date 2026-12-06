@@ -4,9 +4,9 @@
 \alias{ind}
 \title{The individual wealth shifts}
 \format{
-A matrix of length 13128 and width 100
+A matrix of length 13128 and width 50
 \describe{
-\item{V1:V100}{simulated annual shifts in individual wealth}
+\item{V1:V50}{simulated annual shifts in individual wealth}
 }
 }
 \usage{

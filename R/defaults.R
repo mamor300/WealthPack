@@ -9,11 +9,17 @@
 #' }
 w_list <- as.matrix(read.csv("data/w_list.csv"))
 
+#' number of observations
+n = length(w_list)
+
+#' Time Periods
+t = 50
+
 #' The market-wide wealth shifts
 #'
 #' A simulated time-series using an ARMA structure intended to represent 100 years of market shifts based on performance of the past 100 years of the S&P 500
 #'
-#' @format A vector of length 100
+#' @format A vector of length 50
 #' \describe{
 #'   \item{x}{simulated annual shifts in market value}
 #' }
@@ -23,9 +29,9 @@ mar <- as.matrix(read.csv("data/mar.csv"))
 #'
 #' A series of simulated time-series using an ARMA structure intended to represent the annual shifts in individual wealth, independent of market shifts
 #'
-#' @format A matrix of length 13128 and width 100
+#' @format A matrix of length 13128 and width 50
 #' \describe{
-#'   \item{V1:V100}{simulated annual shifts in individual wealth}
+#'   \item{V1:V50}{simulated annual shifts in individual wealth}
 #' }
 ind <- as.matrix(read.csv("data/ind.csv"))
 
@@ -37,7 +43,7 @@ ind <- as.matrix(read.csv("data/ind.csv"))
 #' \describe{
 #'   \item{imp}{impact of market shifts}
 #' }
-imp <- as.vector(read.csv("data/imp.csv")[,1])
+imp <- as.vector(read.csv("data/imp.csv"))
 
 #' The break points of tax brackets
 #'
@@ -45,7 +51,7 @@ imp <- as.vector(read.csv("data/imp.csv")[,1])
 #'
 #' @format A matrix of length 6 and width of 100
 #' \describe{
-#'   \item{V1:V100}{annual tax bracket thresholds}
+#'   \item{V1:V50}{annual tax bracket thresholds}
 #' }
 breaks <- as.matrix(read.csv("data/breaks.csv"))
 
@@ -53,9 +59,9 @@ breaks <- as.matrix(read.csv("data/breaks.csv"))
 #'
 #' Used to sum up total taxes owed, and dependent on inflation and breaks, sums total taxes paid at each rate
 #'
-#' @format A matrix of length 6 and width of 100
+#' @format A matrix of length 6 and width of 50
 #' \describe{
-#'   \item{V1:V100}{inflation-adjusted maximum taxes paid at each rate}
+#'   \item{V1:V50}{inflation-adjusted maximum taxes paid at each rate}
 #' }
 ub_taxes <- as.matrix(read.csv("data/ub_taxes.csv"))
 

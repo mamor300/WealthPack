@@ -4,9 +4,9 @@
 \alias{ub_taxes}
 \title{The taxes paid at the upper bound of each bracket}
 \format{
-A matrix of length 6 and width of 100
+A matrix of length 6 and width of 50
 \describe{
-\item{V1:V100}{inflation-adjusted maximum taxes paid at each rate}
+\item{V1:V50}{inflation-adjusted maximum taxes paid at each rate}
 }
 }
 \usage{

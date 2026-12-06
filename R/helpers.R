@@ -1,14 +1,6 @@
 usethis::use_package("stats")
 usethis::use_mit_license()
 
-#' number of observations
-#' @export
-n = length(w_list)
-
-#' Time Periods
-#' @export
-t = 50
-
 #######################
 # Functions
 #######################
