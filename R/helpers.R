@@ -1,5 +1,7 @@
 usethis::use_package("stats")
 usethis::use_mit_license()
+usethis::use_git()
+usethis::use_github()
 
 #######################
 # Functions
