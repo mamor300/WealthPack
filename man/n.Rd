@@ -2,10 +2,10 @@
 % Please edit documentation in R/defaults.R
 \name{n}
 \alias{n}
-\title{rows and columns}
+\title{number of observations}
 \usage{
 n
 }
 \description{
-rows and columns
+number of observations
 }

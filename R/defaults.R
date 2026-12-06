@@ -9,8 +9,10 @@
 #' }
 w_list <- as.matrix(read.csv("data/w_list.csv"))
 
-#' rows and columns
+#' number of observations
 n = length(w_list)
+
+#' Time Periods
 t = 50
 
 #' The market-wide wealth shifts
