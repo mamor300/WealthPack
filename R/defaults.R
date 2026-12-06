@@ -9,12 +9,6 @@
 #' }
 w_list <- as.matrix(read.csv("data/w_list.csv"))
 
-#' number of observations
-n = length(w_list)
-
-#' Time Periods
-t = 50
-
 #' The market-wide wealth shifts
 #'
 #' A simulated time-series using an ARMA structure intended to represent 100 years of market shifts based on performance of the past 100 years of the S&P 500
