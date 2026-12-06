@@ -14,3 +14,5 @@ Imports:
 Depends: 
     R (>= 3.5)
 LazyData: true
+URL: https://github.com/mamor300/WealthPack
+BugReports: https://github.com/mamor300/WealthPack/issues
